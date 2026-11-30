@@ -3,6 +3,10 @@
     {
       "id": "vol1",
       "name": "Vol.1"
+    },
+    {
+      "id": "vol2",
+      "name": "Vol.2"
     }
   ]
 }
